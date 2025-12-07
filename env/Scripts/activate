@@ -38,7 +38,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV="C:\Users\acer\Desktop\Blogpostproject1\blogpostproject1-master\env"
+VIRTUAL_ENV="C:\Users\acer\Desktop\Blogpostproject1\Blogpostproject1-master\env"
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"

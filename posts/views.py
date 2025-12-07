@@ -62,3 +62,10 @@ def allposts(request):
         'posts': posts,
     }
     return render(request, 'all_posts.html', context)
+from django.shortcuts import render
+from .models import Tag
+
+def tags_list(request):
+    tags = Tag.objects.all()  # Bütün Tag-ləri götürür
+    return render(request, "posts/tags_list.html", {"tags": tags})
+
